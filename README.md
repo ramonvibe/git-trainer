@@ -1,5 +1,9 @@
 # GitQuest
 
+<p align="center"><img src="docs/tela.webp" alt="Tela do GitQuest: questão, terminal simulado e trilha de níveis" width="100%"></p>
+
+**[▶ Jogar agora](https://ramonvibe.github.io/git-trainer/)** · *EN:* Interactive Git training in the browser. You type real commands into a simulated terminal across 30 questions in 3 levels, with hints, badges and streaks. No install, no build. Runs fully offline on GitHub Pages; the optional Node server adds accounts, ranking and comments.
+
 Treinamento interativo de Git em uma SPA estática, sem dependências ou build.
 
 ## Rodar o MVP
